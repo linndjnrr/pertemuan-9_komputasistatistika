@@ -4,3 +4,4 @@ max(mtcars$mpg)
 min(mtcars$mpg)
 
 hist(mtcars$mpg)
+boxplot(mtcars$mpg)
