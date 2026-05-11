@@ -1,0 +1,5 @@
+summary(mtcars$mpg)
+sd(mtcars$mpg)
+max(mtcars$mpg)
+min(mtcars$mpg)
+
