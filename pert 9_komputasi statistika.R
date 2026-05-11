@@ -3,3 +3,4 @@ sd(mtcars$mpg)
 max(mtcars$mpg)
 min(mtcars$mpg)
 
+hist(mtcars$mpg)
